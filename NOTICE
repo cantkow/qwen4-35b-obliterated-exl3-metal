@@ -1,0 +1,19 @@
+This repository's own files (the mac/ orchestrator, recipe.toml, tests, launchd helper, and documentation)
+are licensed under the MIT License; see LICENSE.
+
+The inference engine built and served by this recipe is TensorFold (https://github.com/ashhart/TensorFold,
+Apache License 2.0, copyright the TensorFold contributors), extended on the `feat/qwen4-metal4-unified`
+branch of BobClawblaw/TensorFold (https://github.com/BobClawblaw/TensorFold/tree/feat/qwen4-metal4-unified)
+under the same Apache License 2.0; see LICENSES/Apache-2.0.txt.
+
+The default target checkpoint, BobClawblaw/Qwen4-35B-A3B-OBLITERATED-EXL3-4bpw
+(https://huggingface.co/BobClawblaw/Qwen4-35B-A3B-OBLITERATED-EXL3-4bpw), is an EXL3 4.00 bpw (`mul1` codebook,
+250x2048 Hessian calibrated) quantization of OBLITERATUS/Qwen4-35B-A3B-OBLITERATED
+(https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED, derived from Qwen/Qwen4-35B-A3B,
+Apache License 2.0) with verbatim lossless BF16 backbone/vision weights, transplanted lossless BF16 MTP weights
+from Qwen/Qwen4-35B-A3B, and FP8 E4M3 PLE shards.
+The default external block-8 DFlash2 speculative drafter is RadixArk/Qwen4-35B-A3B-Dflash2
+(https://huggingface.co/RadixArk/Qwen4-35B-A3B-Dflash2), with an optional cyber-specialized DFlash2 preset
+using Blackfrost-AI/Cyber-Frost-35B-DFlash2 (https://huggingface.co/Blackfrost-AI/Cyber-Frost-35B-DFlash2,
+Apache License 2.0).
+This recipe downloads weights directly from Hugging Face at pinned revisions and never redistributes weights.
