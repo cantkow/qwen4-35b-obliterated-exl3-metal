@@ -3,7 +3,7 @@ are licensed under the MIT License; see LICENSE.
 
 The inference engine built and served by this recipe is TensorFold (https://github.com/ashhart/TensorFold,
 Apache License 2.0, copyright the TensorFold contributors), extended on the `feat/qwen4-metal4-unified`
-branch of BobClawblaw/TensorFold (https://github.com/BobClawblaw/TensorFold/tree/feat/qwen4-metal4-unified)
+branch of cantkow/TensorFold (https://github.com/cantkow/TensorFold/tree/feat/qwen4-metal4-unified)
 under the same Apache License 2.0; see LICENSES/Apache-2.0.txt.
 
 The default target checkpoint, BobClawblaw/Qwen4-35B-A3B-OBLITERATED-EXL3-4bpw

@@ -31,8 +31,8 @@ drafter_revision = ""
 drafter_dir = ""                 # optional pre-staged drafter directory; empty uses pinned HF snapshot
 
 [engine]
-# Native Apple Silicon Metal 4 NAX Qwen4-35B-A3B EXL3 + OTF Q8 DFlash2 + Vision branch on BobClawblaw/TensorFold.
-tensorfold_repo = "https://github.com/BobClawblaw/TensorFold.git"
+# Native Apple Silicon Metal 4 NAX Qwen4-35B-A3B EXL3 + OTF Q8 DFlash2 + Vision branch on cantkow/TensorFold.
+tensorfold_repo = "https://github.com/cantkow/TensorFold.git"
 tensorfold_branch = "feat/qwen4-metal4-unified"
 tensorfold_sha = "52df8ca5e27413f47e9f2dbb89343dc3bca2ad68"
 tensorfold_src = ""              # optional local TensorFold checkout; `build` adds a detached worktree under tf_cache
